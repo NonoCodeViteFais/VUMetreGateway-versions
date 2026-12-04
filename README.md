@@ -7,7 +7,7 @@ Application pour Windows 10 et 11 (64 bits), qui fonctionne à côté d'ArrayInt
 
 ### [⬇ VUMetreGateway 0.2.0 — installateur Windows](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.2.0/VUMetreGateway-0.2.0-installation.exe)
 
-`VUMetreGateway-0.2.0-installation.exe` — 34.1 Mo — publiée le 04/12/2026
+`VUMetreGateway-0.2.0-installation.exe` — 34,1 Mo — publiée le 04/12/2026
 
 SHA-256 : `780ce5d66910e1e773ade46111a67199838e06d30e8b563ad77773a56cd508d5`
 
