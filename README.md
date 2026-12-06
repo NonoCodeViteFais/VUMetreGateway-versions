@@ -7,27 +7,30 @@ VUMetreGateway : le nom des fichiers d'installation ne change pas.
 
 ## Télécharger
 
-### [⬇ VUMètre Système 0.5.1 — installateur Windows](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.1/VUMetreGateway-0.5.1-installation.exe)
+### [⬇ VUMètre Système 0.5.2 — installateur Windows](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.2/VUMetreGateway-0.5.2-installation.exe)
 
-`VUMetreGateway-0.5.1-installation.exe` — 36,6 Mo — publiée le 06/12/2026
+`VUMetreGateway-0.5.2-installation.exe` — 36,6 Mo — publiée le 06/12/2026
 
-SHA-256 : `bafffbd71d5141b74cfce2ade694767ef2bbc8a6376b54bccabec71995abbabf`
+SHA-256 : `557235dd609666c2a7769e13f0192872328b25cc310cbcdf03e6129b1d7ef0c8`
 
-### [⬇ Guide complet d'utilisation (PDF)](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.1/Guide_VUMetreGateway.pdf)
+### [⬇ Guide complet d'utilisation (PDF)](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.2/Guide_VUMetreGateway.pdf)
 
 `Guide_VUMetreGateway.pdf` — 3,5 Mo — installation, utilisation, réglages, journaux, mises à jour, dépannage. Il est aussi installé avec l'application (menu Démarrer, dossier VUMètre Système).
 
 Notes et versions précédentes : [Releases](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases).
 
-## Nouveautés de la version 0.5.1
+## Nouveautés de la version 0.5.2
 
-Nouveautés de la version 0.5.1 : canal cardioïde des VGt et VGx
+Nouveautés de la version 0.5.2 : DSP des bridges
 
-- VGt et VGx : nouvelle barre C, le canal cardioïde, qu'AI reçoit mais n'affiche pas. Comme les autres canaux, elle
-  montre le niveau de sortie et la réduction de gain du limiteur (voyant LIM compris).
-- Inspecteur un peu plus large, pour que la barre C tienne sans serrer les autres.
-- Dans un groupe, les enceintes suivent leur numéro de boîte (#1, #2…), même celles placées dans un groupe autre
-  que leur zone.
+- Les DSP des bridges placés dans une zone d'AI s'affichent dans le groupe de cette zone, après les enceintes, comme
+  dans la page Meter d'AI : case Type « Bridge », case ID « DSP n ».
+- Deux barres par DSP : I (entrée du DSP) et O (sortie), de −60 à +24 dB, sans limiteur.
+- Les DSP qui ne sont dans aucune zone ne sont pas affichés. La zone de chaque DSP est lue dans le bridge, en lecture
+  seule, et relue régulièrement comme celle des enceintes.
+- Comme une enceinte, un DSP peut être placé dans un autre groupe ou renommé (clic droit), et ouvert dans
+  l'inspecteur ou le détail.
+- Le titre du panneau compte les DSP à part (« 20 en ligne sur 20 + 3 DSP »).
 
 Les réglages (VUMetreGateway.json) et les journaux sont conservés.
 
