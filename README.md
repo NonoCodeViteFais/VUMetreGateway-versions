@@ -7,37 +7,27 @@ VUMetreGateway : le nom des fichiers d'installation ne change pas.
 
 ## Télécharger
 
-### [⬇ VUMètre Système 0.5.0 — installateur Windows](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.0/VUMetreGateway-0.5.0-installation.exe)
+### [⬇ VUMètre Système 0.5.1 — installateur Windows](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.1/VUMetreGateway-0.5.1-installation.exe)
 
-`VUMetreGateway-0.5.0-installation.exe` — 36,5 Mo — publiée le 05/12/2026
+`VUMetreGateway-0.5.1-installation.exe` — 36,6 Mo — publiée le 06/12/2026
 
-SHA-256 : `c6fcb2eca1ef7926f6b058ff00386fbb48c7473a5ff4ec518985a8bdb57c3743`
+SHA-256 : `bafffbd71d5141b74cfce2ade694767ef2bbc8a6376b54bccabec71995abbabf`
 
-### [⬇ Guide complet d'utilisation (PDF)](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.0/Guide_VUMetreGateway.pdf)
+### [⬇ Guide complet d'utilisation (PDF)](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases/download/v0.5.1/Guide_VUMetreGateway.pdf)
 
-`Guide_VUMetreGateway.pdf` — 3,2 Mo — installation, utilisation, réglages, journaux, mises à jour, dépannage. Il est aussi installé avec l'application (menu Démarrer, dossier VUMètre Système).
+`Guide_VUMetreGateway.pdf` — 3,5 Mo — installation, utilisation, réglages, journaux, mises à jour, dépannage. Il est aussi installé avec l'application (menu Démarrer, dossier VUMètre Système).
 
 Notes et versions précédentes : [Releases](https://github.com/NonoCodeViteFais/VUMetreGateway-versions/releases).
 
-## Nouveautés de la version 0.5.0
+## Nouveautés de la version 0.5.1
 
-Nouveautés de la version 0.5.0 : invisible pour AI, enceintes en bandes
+Nouveautés de la version 0.5.1 : canal cardioïde des VGt et VGx
 
-- VUMètre Système n'apparaît plus dans la liste des appareils d'AI. Il était vu comme une gateway nommée
-  « VUMetreGateway-<nom du PC> » : il ne s'annonce plus du tout sur le réseau. La lecture des gateways et des
-  enceintes ne change pas.
-- Enceintes affichées en bandes, une par groupe, comme la bande du bas de la page Meter d'AI :
-  - numéro de la boîte dans sa ligne (« #n »), lu dans l'enceinte ;
-  - inspecteur toujours affiché : zone, numéro et VU-mètres de l'enceinte choisie ;
-  - bandes de taille M ou G.
-- Groupe plus large que le panneau, au choix :
-  - Défiler : une seule ligne, et une flèche au bord signale les enceintes cachées (rouge si l'une limite) ;
-  - Lignes : les enceintes passent à la ligne.
-- Groupe affiché choisi dans une liste déroulante, en rouge quand une enceinte d'un groupe non affiché limite.
-- Ordre des groupes au choix : glisser le bandeau d'un groupe, ou clic droit → Monter, Descendre, En premier,
-  En dernier, Ranger par nom.
-- Le repère « LIM n » indique le nom du groupe qui limite quand on ne le voit pas (« LIM 2 · Retours »).
-- Barre au-dessus des VU-mètres de la gateway plus compacte : menu des vues, orientation à côté.
+- VGt et VGx : nouvelle barre C, le canal cardioïde, qu'AI reçoit mais n'affiche pas. Comme les autres canaux, elle
+  montre le niveau de sortie et la réduction de gain du limiteur (voyant LIM compris).
+- Inspecteur un peu plus large, pour que la barre C tienne sans serrer les autres.
+- Dans un groupe, les enceintes suivent leur numéro de boîte (#1, #2…), même celles placées dans un groupe autre
+  que leur zone.
 
 Les réglages (VUMetreGateway.json) et les journaux sont conservés.
 
